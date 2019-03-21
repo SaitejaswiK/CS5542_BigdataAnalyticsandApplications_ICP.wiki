@@ -9,20 +9,19 @@
 
 ## Perform dimensionality reduction using Deep Autoencoders and applying K-means clustering and visualize the groups
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP8/Documents/1.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/blob/master/ICP-8/Documentation/Screenshot%20(117).png)
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP8/Documents/NMI%20Cluster%205.JPG)
 
 ## Dataset categories to 5 
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP8/Documents/ncluster.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/blob/master/ICP-8/Documentation/Screenshot%20(118).png)
 
 ## Adding Categories 
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP8/Documents/AddingCategories.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/blob/master/ICP-8/Documentation/Screenshot%20(119).png)
 
 ## Adjusting Plot
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP8/Documents/Cluster%20%3D%205.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/blob/master/ICP-8/Documentation/Screenshot%20(120).png)
 
 
