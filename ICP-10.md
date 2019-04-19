@@ -5,18 +5,18 @@
 
 ## Result
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP10/1.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/tree/master/ICP-10/Documentation/1.PNG)
 
 ## Confusion Matrix 
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP10/2.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/tree/master/ICP-10/Documentation/2.PNG)
 
 ## Categories Used 
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP10/3.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/tree/master/ICP-10/Documentation/3.PNG)
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP10/Capture.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/tree/master/ICP-10/Documentation/4.PNG)
 
 ## Dataset divided into test and train : 
 
-![](https://github.com/pallavidesai/CS5542_BigDataAnalyticsICP/blob/master/ICP10/4.JPG)
+![](https://github.com/SaitejaswiK/CS5542_BigdataAnalyticsandApplications_ICP/tree/master/ICP-10/Documentation/5.PNG)
