@@ -1,6 +1,6 @@
 # CS5542 Big Data Analytics and App In-class Exercise 9
 
-### Submitted by : Saitejaswi Koppuravuri
+### Submitted by : Saitejaswi K
 ### Class ID : 13
 
 
